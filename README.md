@@ -8,6 +8,9 @@ This project is a prototype for the OFI Services Logistics Innovation Challenge 
 - Builds a sustainability dashboard for CO₂ insights.
 - Correlates customer feedback with delivery performance.
 
+## Demo
+[Watch it Here](https://drive.google.com/file/d/1BRGPlQNeYlyUF0TYZPWvbBRAAjJu2K8u/view?usp=sharing)
+
 ## Requirements
 - Python 3.9+
 - Install dependencies:
